@@ -1,0 +1,16 @@
+{
+  "cas": [
+    {
+      "adresse": 2,
+      "valeur": "01"
+    },
+    {
+      "adresse": 6,
+      "valeur": "10"
+    },
+    {
+      "adresse": 10,
+      "valeur": "01"
+    }
+  ]
+}
